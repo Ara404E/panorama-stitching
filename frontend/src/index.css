@@ -9,3 +9,14 @@ body {
   -moz-osx-font-smoothing: grayscale;
   background-color: #f3f4f6;
 }
+
+@keyframes cinematicPan {
+  0% { object-position: 0% 50%; }
+  50% { object-position: 100% 50%; }
+  100% { object-position: 0% 50%; }
+}
+
+.animate-cinematic {
+  animation: cinematicPan 20s ease-in-out infinite;
+  object-fit: cover !important;
+}
